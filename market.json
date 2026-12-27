@@ -1,9 +1,9 @@
 {
-  "rlusd_mcap": 3153504871.2325535,
-  "rlusd_price": 0.999885,
-  "xrp_price": 0.801766,
-  "xrp_mcap": 51052676005.88752,
-  "xrp_change_24h": -2.069112201458113,
-  "updated_at": "2026-12-27T01:26:52Z",
+  "rlusd_mcap": 3153648781.0497775,
+  "rlusd_price": 0.99994,
+  "xrp_price": 0.806956,
+  "xrp_mcap": 51431682577.77505,
+  "xrp_change_24h": 0.3869261937151023,
+  "updated_at": "2026-12-27T07:41:01Z",
   "source": "CoinGecko"
 }
