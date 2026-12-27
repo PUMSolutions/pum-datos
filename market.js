@@ -1,1 +1,1 @@
-window.__PUM_MARKET={"rlusd_mcap": 3172402109.043172, "rlusd_price": 0.999901, "xrp_price": 0.804151, "xrp_mcap": 51250838900.26719, "xrp_change_24h": -0.08971433696152603, "updated_at": "2026-12-27T14:51:42Z", "source": "CoinGecko"};window.dispatchEvent(new Event('pum-market'));
+window.__PUM_MARKET={"rlusd_mcap": 3172719446.407704, "rlusd_price": 0.999948, "xrp_price": 0.807463, "xrp_mcap": 51473026371.73383, "xrp_change_24h": 0.11874173402598376, "updated_at": "2026-12-27T19:28:14Z", "source": "CoinGecko"};window.dispatchEvent(new Event('pum-market'));
